@@ -1,0 +1,5 @@
+{
+  "name": "MyHabit",
+  "description": "A smart, minimalist habit tracker that uses AI to analyze your progress, provide personalized coaching, and visualize your consistency over time.",
+  "requestFramePermissions": []
+}
